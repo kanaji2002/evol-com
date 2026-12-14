@@ -78,7 +78,7 @@ T_min = 0.01
 
 current = create_individual()
 best = current.copy()
-
+print("Initial distance:", evaluate(current))
 while T > T_min:
     neighbor = generate_neighbor(current)
 

@@ -119,6 +119,7 @@ GENERATIONS = 200
 MUTATION_RATE = 0.1
 
 best = min(population, key=evaluate).copy()
+print("Initial makespan:", evaluate(best))
 
 for generation in range(GENERATIONS):
     new_population = []
